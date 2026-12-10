@@ -175,6 +175,8 @@ h1 { margin: 1.35rem 0 1rem; font: 900 clamp(3.5rem, 7vw, 6.3rem)/.96 var(--disp
 .contact-card > p:not(.section-label) { max-width: 570px; margin: 0 auto; color: var(--muted); }
 .button-contact { margin-top: 1.3rem; background: var(--ink); color: white; box-shadow: 0 10px 22px rgba(56,45,63,.16); }
 .button-contact:hover { background: var(--purple-deep); box-shadow: 0 14px 28px rgba(105,64,184,.2); }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.3rem; }
+.contact-actions .button-contact { margin-top: 0; }
 .contact-doodle { position: absolute; top: 14%; right: 10%; color: rgba(211,159,193,.42); font-size: 4rem; transform: rotate(12deg); }
 .contact-footnote { display: block; margin-top: .95rem; color: #9b829e; font-size: .75rem; font-weight: 600; }.contact-footnote span { color: #df8eae; }
 .site-footer { padding: 1.2rem 0 1.7rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
